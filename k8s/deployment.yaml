@@ -14,6 +14,6 @@ spec:
     spec:
       containers:
       - name: demo-app
-        image: ghcr.io/ddk1715/gitops-manifests:75022c1ffb40ccf5ee3dfe521b284dd0ea46dd57
+        image: ghcr.io/bombardyr10/gitops-manifests:cd7774d6c57c8b6d09d6394ec114b49cf36bdc40
         ports:
         - containerPort: 8080
